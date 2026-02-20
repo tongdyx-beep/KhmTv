@@ -1,0 +1,78 @@
+#EXTM3U
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Bayon TV https://livefta.malimarcdn.com/tvkedge/bayonhd.stream/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Hang Meas TV
+
+http://167.99.72.244:1935/hm_hdtv_definst/smil:HMHDTV.smi1/
+
+chunklist w422093947 6800000 sleng.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Rasmey Hang Meas TV
+
+http://111.92.248.134:1934/rhm_hdtv/smil:RHMHDTV.smil/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Apsara TV
+
+http://203.176.130.123:8989/live/apsaratv 480k.stream/chunklist w2102806989.m3u8
+
+#EXTINF:6 tvg-country="KH" tvg-logo="" group-title="Khmer", PNN
+
+http://203.176.130.123:8989/live/pnn_480k.stream/chunklist_w1457817293.m3u8 #EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", TV5
+
+http://203.176.130.123:8989/live/tv5_480k.stream/chunklist_w424287754.m3u8 #EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", TVK
+
+https://livefta.malimarcdn.com/tvkedge/tvkhd.stream/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", TVK2 https://livefta.malimarcdn.com/tvkedge/tvk2.stream/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", BTV News
+
+https://livefta malimarcdn.com/tvkedge/btv.stream/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", SEA TV http://96.9.77.79:1935/live/SEATV/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Khmer TV https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/chunklist.m3u8
+
+http://167.99.65.12:1935/live/ngrp:myStream_all/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Fresh News
+
+#EXTINF:8 tvg-country="KH" tvg-logo=" Logo="" group-title="Khmer", MSJ
+
+TV
+
+WIKI TV #EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer",
+
+http://124.248.165.18:1935/live/myStream.smil/chunklist.m3u8
+
+http://206.189.93.160:1935/live/myStream_728p/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", MSJ TV
+
+http://124.248.165.18:1935/live/myStream.smil/chunklist w1860765658 b2260000_sleng.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Apsara TV http://203.176.130.123:8989/live/apsaratv 480k.stream/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Hang Meas TV
+
+http://111.92.248.134:1934/hm_hdtv/smil:HMHDTV.smil/
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Raksmey Hang Meas TV
+
+chunklist w1966390623 b1800000_sleng.m3u8
+
+http://111.92.248,134:1934/rhm_hdtv/smil: RHMHDTV.smil/
+
+chunklist_w1285021718_b1800000_sleng.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", CTV9 http://203.176.130.123:8989/live/ctv9_480k.stream/chunk list w656074115.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Bayon TV http://203.176.130.123:8989/live/bayontv 488k.stream/chunklist_w619428968.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", SEA TV
+
+http://203.176.130.123:8989/live/seatv 480k.stream/chunklist w1532062211.m3u8 #EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer", Netlink TV
+
+http://192.53.117.208/hls/test.m3u8# KhmTv
+Tv
